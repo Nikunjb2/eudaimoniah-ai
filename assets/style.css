@@ -80,11 +80,37 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; }
 .badge-link:hover { color: var(--ink); }
 
 /* ---------- Hero ---------- */
-.hero { padding: clamp(72px, 10vw, 128px) 0 0; }
+.hero { padding: clamp(56px, 8vw, 104px) 0 0; }
 .hero h1 { font-size: clamp(2.5rem, 5.2vw, 4.2rem); }
 .hero h1 .soft { color: var(--grey-2); }
 .hero-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 36px; }
 .hero .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* Big logo lockup (mirrors the deck's title slide) */
+.lockup { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 30px); margin-bottom: clamp(72px, 10vw, 128px); }
+.lockup-mark { width: clamp(64px, 8.5vw, 112px); height: auto; flex: none; }
+.lockup-rule { width: 1.5px; align-self: stretch; background: var(--ink); opacity: 0.85; transform-origin: top; }
+.lockup-text { display: flex; flex-direction: column; }
+.lockup-name { font-size: clamp(2rem, 5.2vw, 4.2rem); font-weight: 600; letter-spacing: -0.035em; line-height: 1; white-space: nowrap; }
+.lockup-tag { margin-top: clamp(8px, 1.2vw, 14px); font-size: clamp(0.66rem, 1.15vw, 0.98rem); font-weight: 500; letter-spacing: 0.34em; text-transform: uppercase; color: var(--grey); white-space: nowrap; }
+
+/* Intro sequence: shield spins in, rule draws, name + tagline slide in, then the rest rises */
+.js .lockup-mark { animation: mark-in 1.3s var(--ease) both; }
+.js .lockup-rule { animation: rule-in 0.7s var(--ease) 0.75s both; }
+.js .lockup-name { animation: slide-in 0.9s var(--ease) 0.95s both; }
+.js .lockup-tag { animation: slide-in 0.9s var(--ease) 1.15s both; }
+.js .intro-rise { animation: rise 1s var(--ease) both; }
+.js h1.intro-rise { animation-delay: 1.45s; }
+.js .hero-row.intro-rise { animation-delay: 1.65s; }
+.js .window.intro-rise { animation-delay: 1.85s; }
+@keyframes mark-in { from { opacity: 0; transform: rotate(-140deg) scale(0.55); } to { opacity: 1; transform: none; } }
+@keyframes rule-in { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes slide-in { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
+.js .intro-rise { opacity: 0; transform: translateY(16px); }
+
+/* Small nav logo waits until the big logo is scrolled past */
+.js .home-nav .brand { opacity: 0; transform: translateY(6px); pointer-events: none; transition: opacity 0.4s, transform 0.4s var(--ease); }
+.js .home-nav.show-brand .brand { opacity: 1; transform: none; pointer-events: auto; }
 
 /* Product window */
 .window {
@@ -135,10 +161,10 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; }
 .msg.done svg { flex: none; margin-top: 3px; }
 .js .phone .msg { opacity: 0; transform: translateY(8px); }
 .js .phone.play .msg { animation: rise 0.6s var(--ease) forwards; }
-.js .phone.play .msg:nth-child(1) { animation-delay: 0.4s; }
-.js .phone.play .msg:nth-child(2) { animation-delay: 1.4s; }
-.js .phone.play .msg:nth-child(3) { animation-delay: 2s; }
-.js .phone.play .msg:nth-child(4) { animation-delay: 2.9s; }
+.js .phone.play .msg:nth-child(1) { animation-delay: 2.4s; }
+.js .phone.play .msg:nth-child(2) { animation-delay: 3.3s; }
+.js .phone.play .msg:nth-child(3) { animation-delay: 3.9s; }
+.js .phone.play .msg:nth-child(4) { animation-delay: 4.7s; }
 @keyframes rise { to { opacity: 1; transform: none; } }
 
 /* ---------- Credibility row ---------- */
@@ -276,5 +302,5 @@ footer a:hover { color: var(--ink); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .js .reveal, .js .phone .msg { opacity: 1; transform: none; transition: none; animation: none; }
+  .js .reveal, .js .phone .msg, .js .intro-rise, .js .lockup-mark, .js .lockup-rule, .js .lockup-name, .js .lockup-tag { opacity: 1; transform: none; transition: none; animation: none; }
 }

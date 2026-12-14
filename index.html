@@ -29,7 +29,7 @@
   </div>
 </div>
 
-<header class="nav" id="top">
+<header class="nav home-nav" id="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Eudaimoniah AI home">
       <img src="assets/emblem.svg" alt="" width="24" height="26">
@@ -51,8 +51,16 @@
   <!-- Hero -->
   <section class="hero">
     <div class="wrap">
-      <h1>Your AI. In your palm.<br><span class="soft">Private. Personal. Acts for you.</span></h1>
-      <div class="hero-row">
+      <div class="lockup" id="lockup" role="img" aria-label="Eudaimoniah AI, AI for human flourishing">
+        <img class="lockup-mark" src="assets/emblem.svg" alt="">
+        <span class="lockup-rule" aria-hidden="true"></span>
+        <div class="lockup-text" aria-hidden="true">
+          <span class="lockup-name">Eudaimoniah AI</span>
+          <span class="lockup-tag">AI for human flourishing</span>
+        </div>
+      </div>
+      <h1 class="intro-rise">Your AI. In your palm.<br><span class="soft">Private. Personal. Acts for you.</span></h1>
+      <div class="hero-row intro-rise">
         <div class="actions">
           <a class="btn" href="#waitlist">Join the waitlist</a>
           <a class="btn btn-ghost" href="#product">See how it works</a>
@@ -60,7 +68,7 @@
         <a class="badge-link hide-sm" href="blog/"><b>New</b> Notes from the build →</a>
       </div>
 
-      <div class="window" role="img" aria-label="Concept of the Eudaimoniah app: today's plan, a conversation on the phone, and what the assistant has learned, all stored on the device">
+      <div class="window intro-rise" role="img" aria-label="Concept of the Eudaimoniah app: today's plan, a conversation on the phone, and what the assistant has learned, all stored on the device">
         <div class="win-bar">
           <div class="crumbs"><img src="assets/emblem.svg" alt=""><span class="hide-xs">Eudaimoniah</span><span class="hide-xs">›</span><b>Today</b></div>
           <div class="tabs"><span class="tab on">Plan</span><span class="tab">Focus</span><span class="tab">Memory</span></div>
@@ -279,6 +287,14 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Show the small nav logo only after the big hero logo has scrolled away.
+  var lockup = document.getElementById('lockup');
+  if ('IntersectionObserver' in window && lockup) {
+    new IntersectionObserver(function (e) {
+      nav.classList.toggle('show-brand', !e[0].isIntersecting);
+    }, { rootMargin: '-64px 0px 0px 0px' }).observe(lockup);
+  } else { nav.classList.add('show-brand'); }
 
   var phone = document.getElementById('phone');
   var items = document.querySelectorAll('.reveal');
