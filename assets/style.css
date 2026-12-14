@@ -54,8 +54,12 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; }
 }
 .nav.scrolled { border-bottom-color: var(--line); }
 .nav .wrap { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 1.05rem; letter-spacing: -0.02em; white-space: nowrap; }
-.brand img { width: 24px; height: 26px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 600; font-size: 1.05rem; letter-spacing: -0.02em; white-space: nowrap; }
+.brand img { width: 28px; height: 30px; flex: none; }
+.brand-name { font-size: 1.12rem; font-weight: 600; letter-spacing: -0.025em; }
+.brand-ai { font-weight: 300; letter-spacing: 0.02em; }
+footer .brand img { width: 21px; height: 22px; }
+footer .brand-name { font-size: 0.95rem; color: var(--ink); }
 .nav-links { display: flex; align-items: center; gap: 26px; font-size: 0.9rem; }
 .nav-links a { text-decoration: none; color: var(--grey); transition: color 0.2s; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); }
