@@ -56,6 +56,14 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; }
 .nav .wrap { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 1.05rem; letter-spacing: -0.02em; white-space: nowrap; }
 .brand img { width: 24px; height: 26px; }
+/* Nav lockup: shield | name over a tagline justified to the name's width */
+.nav .brand { gap: 12px; }
+.nav .brand img { width: 32px; height: 34px; flex: none; }
+.brand-rule { width: 1px; height: 30px; background: var(--ink); opacity: 0.7; flex: none; }
+.brand-text { display: inline-flex; flex-direction: column; line-height: 1; }
+.brand-name { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.025em; }
+.brand-tag { display: flex; justify-content: space-between; width: 0; min-width: 100%; margin-top: 5px; font-size: 0.5rem; font-weight: 500; color: var(--grey); }
+.brand-tag i { font-style: normal; }
 .nav-links { display: flex; align-items: center; gap: 26px; font-size: 0.9rem; }
 .nav-links a { text-decoration: none; color: var(--grey); transition: color 0.2s; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); }
@@ -272,6 +280,11 @@ footer a:hover { color: var(--ink); }
   .post-item { grid-template-columns: 1fr; gap: 6px; }
   .announce span { display: none; }
   .hide-sm { display: none !important; }
+  .nav .brand { gap: 9px; }
+  .nav .brand img { width: 28px; height: 30px; }
+  .brand-rule { height: 26px; }
+  .brand-name { font-size: 1.02rem; }
+  .brand-tag { font-size: 0.42rem; margin-top: 4px; }
   .nav-links { gap: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
