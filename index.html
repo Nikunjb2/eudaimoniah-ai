@@ -3,36 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Eudaimoniah AI · Your AI, in your palm</title>
-  <meta name="description" content="Eudaimoniah AI builds a private, personal AI assistant that runs on your phone, learns you, and acts for you across your apps. Built at IISc Bangalore.">
+  <title>Eudaimoniah AI · Your AI. In your palm.</title>
+  <meta name="description" content="A personal AI assistant that knows you, acts for you, and never leaves your phone. Built at IISc Bangalore.">
   <meta name="theme-color" content="#f7f4ec">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Eudaimoniah AI · Your AI, in your palm">
-  <meta property="og:description" content="A private, personal AI assistant that lives on your phone, learns you, and acts for you across your apps.">
+  <meta property="og:title" content="Eudaimoniah AI · Your AI. In your palm.">
+  <meta property="og:description" content="A personal AI assistant that knows you, acts for you, and never leaves your phone.">
   <meta property="og:image" content="https://nikunjb2.github.io/eudaimoniah-ai/assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" type="image/svg+xml" href="assets/emblem.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+
+<div class="announce">
+  <div class="wrap">
+    <div><strong>Now building</strong> <span>Our first prototype is in progress.</span></div>
+    <a href="blog/why-we-are-building-eudaimoniah.html">Why we’re building it →</a>
+  </div>
+</div>
 
 <header class="nav" id="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Eudaimoniah AI home">
-      <img src="assets/emblem.svg" alt="" width="30" height="32">
-      Eudaimoniah AI
+      <img src="assets/emblem.svg" alt="" width="24" height="26">
+      Eudaimoniah
     </a>
     <nav class="nav-links" aria-label="Main">
-      <a class="hide-sm" href="#how">How it works</a>
-      <a class="hide-sm" href="#progress">Progress</a>
+      <a class="hide-sm" href="#product">Product</a>
+      <a class="hide-sm" href="#privacy">Privacy</a>
       <a class="hide-sm" href="#team">Team</a>
       <a href="blog/">Blog</a>
-      <a class="btn btn-sm" href="#contact"><span>Get<span class="hide-xs"> early</span> access</span></a>
+      <span class="sep hide-sm"></span>
+      <a class="btn btn-sm" href="#waitlist">Join waitlist</a>
     </nav>
   </div>
 </header>
@@ -42,277 +51,208 @@
   <!-- Hero -->
   <section class="hero">
     <div class="wrap">
-      <div>
-        <span class="eyebrow">AI for human flourishing</span>
-        <h1>Your AI,<br>in your palm.</h1>
-        <p class="lede">A private personal assistant that lives on your phone. It learns you, takes the friction out of everyday life, and acts for you across your apps by voice, text or a tap.</p>
-        <div class="hero-cta">
-          <a class="btn" href="mailto:rananikunj473@gmail.com?subject=Early%20access%20to%20Eudaimoniah%20AI">Join the early tester list</a>
-          <a class="btn btn-ghost" href="#how">See how it works</a>
+      <h1>Your AI. In your palm.<br><span class="soft">Private. Personal. Acts for you.</span></h1>
+      <div class="hero-row">
+        <div class="actions">
+          <a class="btn" href="#waitlist">Join the waitlist</a>
+          <a class="btn btn-ghost" href="#product">See how it works</a>
         </div>
-        <div class="hero-meta">
-          <span>Runs on the device</span>
-          <span>Android first</span>
-          <span>Built at IISc Bangalore</span>
-        </div>
+        <a class="badge-link hide-sm" href="blog/"><b>New</b> Notes from the build →</a>
       </div>
 
-      <div>
-        <div class="phone" role="img" aria-label="Concept: the assistant turning one spoken request into a reminder, a calendar block and a focus mode">
-          <div class="phone-screen">
-            <div class="phone-top"><span>9:41</span><span class="pill"></span><span>100%</span></div>
-            <div class="phone-title"><img src="assets/emblem.svg" alt="">Eudaimoniah</div>
-            <div class="chat">
-              <div class="bubble me">Remind me to pay the hostel fee before Friday, and keep 2 hours free for my DSA assignment.</div>
-              <div class="bubble ai">Done:
-                <ul>
-                  <li>Fee reminder, Thu 6:00 pm</li>
-                  <li>Wed 4 to 6 pm blocked for DSA</li>
-                </ul>
-              </div>
-              <div class="bubble ai">You usually lose that slot to Instagram. Mute it during the block?</div>
-              <div class="chips"><span class="chip">Yes, mute it</span><span class="chip">Not now</span></div>
+      <div class="window" role="img" aria-label="Concept of the Eudaimoniah app: today's plan, a conversation on the phone, and what the assistant has learned, all stored on the device">
+        <div class="win-bar">
+          <div class="crumbs"><img src="assets/emblem.svg" alt=""><span class="hide-xs">Eudaimoniah</span><span class="hide-xs">›</span><b>Today</b></div>
+          <div class="tabs"><span class="tab on">Plan</span><span class="tab">Focus</span><span class="tab">Memory</span></div>
+          <span class="ondevice">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            On-device
+          </span>
+        </div>
+        <div class="win-body">
+          <div class="pane pane-left">
+            <div class="pane-title">Today</div>
+            <div class="plan">
+              <div class="plan-item done"><time>08:30</time><span>Algorithms lecture</span></div>
+              <div class="plan-item"><time>13:00</time><span>Pay hostel fee<small>Reminder set</small></span></div>
+              <div class="plan-item focus"><time>16:00</time><span>Focus: DSA assignment<small>Notifications quiet</small></span></div>
+              <div class="plan-item"><time>19:30</time><span>Call home</span></div>
+              <div class="plan-item"><time>23:00</time><span>Wind down<small>Phone goes quiet</small></span></div>
             </div>
-            <div class="phone-foot">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-              Processed on this phone. Nothing sent to the cloud.
+          </div>
+          <div class="pane stage">
+            <div class="phone" id="phone">
+              <div class="screen">
+                <div class="status"><span>9:41</span><span class="island"></span><span>●●●</span></div>
+                <div class="app-head"><img src="assets/emblem.svg" alt=""><span>Eudaimoniah</span></div>
+                <div class="thread">
+                  <div class="msg me">Assignment due Friday. Help me actually do it.</div>
+                  <div class="msg ai done">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#4f7a3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+                    <span>4 to 6 pm today is yours. Blocked in your calendar.</span>
+                  </div>
+                  <div class="msg ai">I’ll keep Instagram quiet until you’re done.</div>
+                  <div class="msg me">Perfect.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pane pane-right">
+            <div class="pane-title">What it has learned</div>
+            <div class="memory">
+              <div class="mem"><small>Focus</small>You do your best work between 4 and 6 pm.</div>
+              <div class="mem"><small>Habit</small>Late-night scrolling usually starts around 11.</div>
+              <div class="mem"><small>Preference</small>Reminders work best the evening before.</div>
+            </div>
+            <div class="lockline">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              Stored on this phone only.
             </div>
           </div>
         </div>
-        <p class="concept-tag">Product concept · prototype in progress</p>
+      </div>
+      <p class="caption">Product concept. Prototype in progress.</p>
+    </div>
+  </section>
+
+  <!-- Credibility -->
+  <section class="cred">
+    <div class="wrap">
+      <p>Built by researchers from IISc Bangalore</p>
+      <div class="cred-row">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg>On-device AI</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Private by design</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/></svg>AI safety research</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Android first</span>
       </div>
     </div>
   </section>
 
-  <!-- Problem -->
-  <section class="alt" id="problem">
+  <!-- Product -->
+  <section class="section" id="product">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">The problem</span>
-        <h2>Everyone deserves a personal assistant. Only a few have one.</h2>
+      <div class="sec-head reveal">
+        <h2>Built around you.<span class="soft">An assistant that learns you, not the other way round.</span></h2>
       </div>
-      <div class="grid grid-3">
-        <article class="card">
-          <span class="num">01</span>
-          <h3>Your phone doesn’t know you</h3>
-          <p>It holds your whole life, but it can’t remember what matters to you or act for you.</p>
+      <div class="cards cards-3">
+        <article class="card reveal">
+          <div class="preview">
+            <div class="chip-stack">
+              <div class="chip"><i>Goal</i>Finish the semester strong</div>
+              <div class="chip"><i>Habit</i>Gym on Tuesdays</div>
+              <div class="chip"><i>Dislike</i>Calls before 9 am</div>
+            </div>
+          </div>
+          <div class="card-text"><b>Personal.</b> It learns your goals, habits, likes and dislikes, and keeps learning.</div>
         </article>
-        <article class="card">
-          <span class="num">02</span>
-          <h3>You do all the work</h3>
-          <p>Unlocking, finding the app, typing every detail, switching apps. The boring but important tasks get put off.</p>
+        <article class="card reveal">
+          <div class="preview">
+            <div class="ctx">
+              <div class="ctx-pills"><span>Tue</span><span>3:58 pm</span><span>Library</span><span>Do not disturb</span></div>
+              <div class="ctx-card"><small>In 2 minutes</small>Your focus block starts. Want me to silence everything except family?</div>
+            </div>
+          </div>
+          <div class="card-text"><b>Context.</b> It knows your moment: the time, the place and what you’re doing.</div>
         </article>
-        <article class="card">
-          <span class="num">03</span>
-          <h3>AI asks for your privacy</h3>
-          <p>Today’s assistants are generic, fail at simple tasks, and need your personal data on someone else’s servers.</p>
-        </article>
-      </div>
-      <p class="footnote">People are forced to choose between <strong>real help</strong> and <strong>their privacy</strong>.</p>
-    </div>
-  </section>
-
-  <!-- Insight -->
-  <section class="insight">
-    <div class="wrap">
-      <span class="eyebrow">The insight</span>
-      <h2>The apps that hurt us are effortless, engaging and addictive. <em>The apps that help us are hard to use.</em></h2>
-      <p>Social media is designed to be easy, so it becomes a habit and pulls people into doomscrolling. We want the right action to be just as easy.</p>
-    </div>
-  </section>
-
-  <!-- Solution / how it works -->
-  <section id="how">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Our solution</span>
-        <h2>A personal assistant for everyone, living privately on your phone.</h2>
-        <p class="lede">Runs locally. Learns you. Acts for you. We focus on five things and do each of them deeply.</p>
-      </div>
-      <div class="deep">
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
-          <h3>Deep personalization</h3>
-          <p>Keeps learning your goals, habits, likes and dislikes.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-          <h3>Deep context</h3>
-          <p>Knows your moment: the time, the place and what you’re doing.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-          <h3>Deep privacy</h3>
-          <p>Everything runs and stays on your phone.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-          <h3>Deep integration</h3>
-          <p>Works across your apps, not inside just one.</p>
-        </article>
-        <article class="card dark">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <h3>Deep trust</h3>
-          <p>Asks before it acts, is built to resist manipulation, and leaves you in control.</p>
+        <article class="card reveal">
+          <div class="preview">
+            <div class="apps">
+              <span class="app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+              <span class="app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg></span>
+              <span class="app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+              <span class="app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9 6 9-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg></span>
+              <span class="app core"><img src="assets/emblem.svg" alt=""></span>
+              <span class="app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+              <span class="app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></span>
+              <span class="app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <span class="app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+            </div>
+          </div>
+          <div class="card-text"><b>Capable.</b> It acts across your apps, not inside just one, by voice, text or a tap.</div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Why now -->
-  <section class="alt" id="why-now">
+  <!-- Privacy -->
+  <section class="section" id="privacy">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Why now</span>
-        <h2>Three shifts make this possible today.</h2>
+      <div class="sec-head reveal">
+        <h2>Private by design.<span class="soft">Your life stays on your phone.</span></h2>
       </div>
-      <div class="grid grid-3">
-        <article class="card">
-          <span class="num">01</span>
-          <h3>Cloud AI can’t hold your private life</h3>
-          <p>People can’t safely hand cloud assistants their passwords, bank details, habits and routines. In one survey, <a href="https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m10/cisco-survey-shows-strong-relationship-between-privacy-awareness-and-trust-in-ai.html" target="_blank" rel="noopener">84% of people</a> worried that what they type into AI could become public.</p>
+      <div class="cards cards-2">
+        <article class="card reveal">
+          <div class="preview">
+            <div class="device">
+              <div class="mini-phone"><div><b>Model</b>runs here</div></div>
+              <svg class="nocloud" viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 36h30a10 10 0 0 0 0-20 14 14 0 0 0-27-3A11 11 0 0 0 18 36z"/><path d="M8 4l48 36"/></svg>
+            </div>
+          </div>
+          <div class="card-text"><b>On-device.</b> The AI runs on your phone. Your messages, habits and plans never go to a server.</div>
         </article>
-        <article class="card">
-          <span class="num">02</span>
-          <h3>Phones can now run AI</h3>
-          <p>Phones now ship with AI chips (NPUs), and small open models can reason and call tools on the device itself.</p>
-        </article>
-        <article class="card">
-          <span class="num">03</span>
-          <h3>Phone agents are becoming real</h3>
-          <p>Google and Apple have begun shipping assistants that act inside apps, and users say both still fail at simple tasks.</p>
+        <article class="card reveal">
+          <div class="preview">
+            <div class="sheet">
+              <p>Mute Instagram until 6 pm so you can finish the assignment?</p>
+              <div class="row"><span>Not now</span><span class="yes">Yes, mute it</span></div>
+            </div>
+          </div>
+          <div class="card-text"><b>Asks first.</b> Nothing happens without your OK. You stay in control, always.</div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Progress -->
-  <section id="progress">
+  <!-- Quotes -->
+  <section class="section">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Progress and plan</span>
-        <h2>Where we are, and what’s next.</h2>
-      </div>
-      <div class="road">
-        <article class="card dark">
-          <span class="stage">Now</span>
-          <h3>Prototype</h3>
-          <p>Research done. Building the first prototype.</p>
-        </article>
-        <article class="card">
-          <span class="stage">Next</span>
-          <h3>Proof of concept</h3>
-          <p>The agent on a real phone, tested with college students.</p>
-        </article>
-        <article class="card">
-          <span class="stage">Then</span>
-          <h3>MVP</h3>
-          <p>A product students and professionals use every day.</p>
-        </article>
-        <article class="card">
-          <span class="stage">After</span>
-          <h3>Launch</h3>
-          <p>Android first, then iPhone and phone-maker partners.</p>
-        </article>
-      </div>
-      <div class="split">
-        <div>
-          <span class="eyebrow">How we build fast</span>
-          <p>On proven open-source foundations, so our effort goes into personalization and trust.</p>
-        </div>
-        <div>
-          <span class="eyebrow">How we measure success</span>
-          <p>Daily users, users still active after four weeks, and 40%+ who would be very disappointed without it.</p>
-        </div>
+      <div class="quotes">
+        <figure class="quote reveal" style="margin:0">
+          <p>“The apps that hurt us are effortless. <span class="soft">The apps that help us are hard to use.”</span></p>
+          <div class="by"><img src="assets/emblem.svg" alt=""><div><b>The insight</b>Why Eudaimoniah exists</div></div>
+        </figure>
+        <figure class="quote accent reveal" style="margin:0">
+          <p>“We’re making the right thing as easy as the wrong one.”</p>
+          <div class="by"><img src="assets/emblem.svg" alt=""><div><b>Nikunj Bhil</b>Founder &amp; CEO</div></div>
+        </figure>
       </div>
     </div>
   </section>
 
   <!-- Team -->
-  <section class="alt team" id="team">
+  <section class="section" id="team">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Team</span>
-        <h2>Built at IISc Bangalore.</h2>
-        <p class="lede">We know hard problems are coming. We’re a team that solves them.</p>
+      <div class="sec-head reveal">
+        <h2>Built at IISc Bangalore.<span class="soft">Researchers in ML, AI and AI safety.</span></h2>
       </div>
-      <div class="grid grid-3">
-        <article class="card dark">
-          <div class="avatar" aria-hidden="true">NB</div>
-          <span class="role">Founder &amp; CEO</span>
+      <div class="team">
+        <div class="person reveal">
           <h3>Nikunj Bhil</h3>
-          <p>M.Tech in Computational and Data Sciences, IISc. ML and AI safety researcher.</p>
-          <div class="links"><a href="https://www.linkedin.com/in/nikunj-bhil/" target="_blank" rel="noopener">LinkedIn</a><a href="https://nikunjb2.github.io/nikunj-bhil.github.io/" target="_blank" rel="noopener">Personal site</a><a href="mailto:rananikunj473@gmail.com">Email</a></div>
-        </article>
-        <article class="card">
-          <div class="avatar" aria-hidden="true">B</div>
-          <span class="role">Founding engineer</span>
+          <p class="role">Founder &amp; CEO</p>
+          <p>M.Tech, Computational and Data Sciences, IISc. ML and AI safety researcher.</p>
+          <a href="https://www.linkedin.com/in/nikunj-bhil/" target="_blank" rel="noopener">LinkedIn →</a>
+        </div>
+        <div class="person reveal">
           <h3>Birva</h3>
-          <p>M.Tech in AI, IISc. Joining soon.</p>
-        </article>
-        <article class="card">
-          <div class="avatar" aria-hidden="true">B</div>
-          <span class="role">Founding engineer</span>
+          <p class="role">Founding Engineer</p>
+          <p>M.Tech, AI, IISc.</p>
+        </div>
+        <div class="person reveal">
           <h3>Bansari</h3>
-          <p>M.Tech in Computer Science, IISc. Joining soon.</p>
-        </article>
+          <p class="role">Founding Engineer</p>
+          <p>M.Tech, Computer Science, IISc.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Vision -->
-  <section id="vision">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Vision</span>
-        <h2>Where this goes.</h2>
-      </div>
-      <div class="grid grid-4">
-        <article class="card">
-          <span class="num">01</span>
-          <h3>Your personal agent</h3>
-          <p>A private AI on your phone that knows you and acts for you.</p>
-        </article>
-        <article class="card">
-          <span class="num">02</span>
-          <h3>Build your own</h3>
-          <p>A framework for anyone to create agents that run on the device.</p>
-        </article>
-        <article class="card">
-          <span class="num">03</span>
-          <h3>Your AI, online</h3>
-          <p>Your agent represents you to the world, safely.</p>
-        </article>
-        <article class="card dark">
-          <span class="num">04</span>
-          <h3>The AI layer of every phone</h3>
-          <p>The on-device engine behind countless services and assistants.</p>
-        </article>
-      </div>
-      <p class="vision-quote">In five years, most phones will run AI on the device. We’ll be the AI that truly knows its owner, protects their data and helps them flourish.</p>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" style="padding-top:0">
-    <div class="wrap">
-      <div class="cta">
-        <div>
-          <span class="eyebrow">Get involved</span>
-          <h2>Help us build it.</h2>
-          <p>We’re looking for our first testers, for people who care about private AI, and for partners who want to put it on more phones.</p>
-        </div>
-        <div class="cta-list">
-          <a class="cta-item" href="mailto:rananikunj473@gmail.com?subject=Early%20tester%20-%20Eudaimoniah%20AI">
-            <div><strong>Become an early tester</strong><span>Students and professionals, Android</span></div><span class="arrow">→</span>
-          </a>
-          <a class="cta-item" href="mailto:rananikunj473@gmail.com?subject=Partnership%20-%20Eudaimoniah%20AI">
-            <div><strong>Partner with us</strong><span>Phone makers and platforms</span></div><span class="arrow">→</span>
-          </a>
-          <a class="cta-item" href="mailto:rananikunj473@gmail.com?subject=Hello%20from%20an%20investor">
-            <div><strong>Investors</strong><span>Talk to the founder</span></div><span class="arrow">→</span>
-          </a>
-        </div>
+  <!-- Ending -->
+  <section class="ending" id="waitlist">
+    <div class="wrap reveal">
+      <h2>Built for you.<br><span class="soft">Coming soon.</span></h2>
+      <div class="actions">
+        <a class="btn" href="mailto:rananikunj473@gmail.com?subject=Waitlist%20-%20Eudaimoniah%20AI">Join the waitlist</a>
+        <a class="btn btn-ghost" href="mailto:rananikunj473@gmail.com">Contact the founder</a>
       </div>
     </div>
   </section>
@@ -321,25 +261,40 @@
 
 <footer>
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/emblem.svg" alt="" width="24" height="26">Eudaimoniah AI</a>
+    <a class="brand" href="#top"><img src="assets/emblem.svg" alt="" width="20" height="22">Eudaimoniah</a>
     <nav aria-label="Footer">
       <a href="blog/">Blog</a>
+      <a href="#privacy">Privacy</a>
       <a href="#team">Team</a>
-      <a href="mailto:rananikunj473@gmail.com">rananikunj473@gmail.com</a>
+      <a href="mailto:rananikunj473@gmail.com">Contact</a>
     </nav>
-    <span>© <span id="year">2026</span> Eudaimoniah AI · Bengaluru, India</span>
+    <span>© <span id="year">2026</span> Eudaimoniah AI · Bengaluru</span>
   </div>
 </footer>
 
 <script>
-  // Border under the nav once the page is scrolled; keep the footer year current.
-  (function () {
-    var nav = document.querySelector('.nav');
-    function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 8); }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    document.getElementById('year').textContent = new Date().getFullYear();
-  })();
+(function () {
+  var nav = document.querySelector('.nav');
+  function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 50); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var phone = document.getElementById('phone');
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    phone.classList.add('play');
+    items.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add(e.target === phone ? 'play' : 'in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+  io.observe(phone);
+  items.forEach(function (el) { io.observe(el); });
+})();
 </script>
 </body>
 </html>
